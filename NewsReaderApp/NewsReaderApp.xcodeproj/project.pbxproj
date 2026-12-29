@@ -112,6 +112,7 @@
 			);
 			name = NewsReaderApp;
 			packageProductDependencies = (
+				D069EF7110E314A200E1C08C /* NewsCore */,
 			);
 			productName = NewsReaderApp;
 			productReference = D069EF4630E3129400E1C08C /* NewsReaderApp.app */;
@@ -581,6 +582,14 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D069EF7110E314A200E1C08C /* NewsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D069EF7030E314A200E1C08C /* XCLocalSwiftPackageReference "../Packages/NewsCore" */;
+			productName = NewsCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCLocalSwiftPackageReference section */
 		D069EF7030E314A200E1C08C /* XCLocalSwiftPackageReference "../Packages/NewsCore" */ = {
